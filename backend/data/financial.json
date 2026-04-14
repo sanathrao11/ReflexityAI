@@ -1,0 +1,168 @@
+{
+  "commodities": {
+    "crude_oil": {
+      "name": "Crude Oil (WTI)",
+      "ticker": "CL=F",
+      "price": 82.45,
+      "change_pct": 1.23,
+      "unit": "USD/barrel",
+      "52w_high": 95.03,
+      "52w_low": 63.57,
+      "description": "West Texas Intermediate crude benchmark"
+    },
+    "brent_crude": {
+      "name": "Brent Crude",
+      "ticker": "BZ=F",
+      "price": 86.12,
+      "change_pct": 1.10,
+      "unit": "USD/barrel",
+      "52w_high": 98.40,
+      "52w_low": 67.22,
+      "description": "International benchmark crude"
+    },
+    "natural_gas": {
+      "name": "Natural Gas",
+      "ticker": "NG=F",
+      "price": 2.34,
+      "change_pct": -0.85,
+      "unit": "USD/MMBtu",
+      "52w_high": 3.65,
+      "52w_low": 1.52,
+      "description": "Henry Hub natural gas futures"
+    },
+    "copper": {
+      "name": "Copper",
+      "ticker": "HG=F",
+      "price": 4.28,
+      "change_pct": 0.42,
+      "unit": "USD/lb",
+      "52w_high": 4.65,
+      "52w_low": 3.52,
+      "description": "Copper futures — leading economic indicator"
+    },
+    "wheat": {
+      "name": "Wheat",
+      "ticker": "ZW=F",
+      "price": 553.25,
+      "change_pct": -1.20,
+      "unit": "USD/bushel (cents)",
+      "52w_high": 645.00,
+      "52w_low": 498.50,
+      "description": "CBOT wheat futures"
+    }
+  },
+  "equity_indices": {
+    "sp500": {
+      "name": "S&P 500",
+      "ticker": "^GSPC",
+      "price": 5234.18,
+      "change_pct": 0.34,
+      "description": "US large-cap equity index"
+    },
+    "nasdaq": {
+      "name": "NASDAQ Composite",
+      "ticker": "^IXIC",
+      "price": 16421.22,
+      "change_pct": 0.51,
+      "description": "US tech-heavy index"
+    },
+    "vix": {
+      "name": "VIX (Fear Index)",
+      "ticker": "^VIX",
+      "price": 16.82,
+      "change_pct": -3.10,
+      "description": "Implied volatility of S&P 500 options"
+    }
+  },
+  "sector_etfs": {
+    "XLE": {
+      "name": "Energy Select Sector SPDR",
+      "price": 90.34,
+      "change_pct": 1.45,
+      "sector": "Energy",
+      "top_holdings": ["XOM", "CVX", "COP", "SLB", "EOG"]
+    },
+    "SOXX": {
+      "name": "iShares Semiconductor ETF",
+      "price": 213.82,
+      "change_pct": 0.88,
+      "sector": "Semiconductors",
+      "top_holdings": ["NVDA", "AVGO", "AMD", "INTC", "QCOM"]
+    },
+    "ITA": {
+      "name": "iShares US Aerospace & Defense ETF",
+      "price": 137.55,
+      "change_pct": 2.10,
+      "sector": "Defense",
+      "top_holdings": ["RTX", "LMT", "BA", "NOC", "GD"]
+    },
+    "XLK": {
+      "name": "Technology Select Sector SPDR",
+      "price": 220.44,
+      "change_pct": 0.62,
+      "sector": "Technology",
+      "top_holdings": ["AAPL", "MSFT", "NVDA", "AVGO", "ORCL"]
+    },
+    "MOO": {
+      "name": "VanEck Agribusiness ETF",
+      "price": 78.91,
+      "change_pct": -0.30,
+      "sector": "Agriculture",
+      "top_holdings": ["NTR", "DE", "MOS", "CF", "ADM"]
+    },
+    "IYT": {
+      "name": "iShares Transportation Average ETF",
+      "price": 64.22,
+      "change_pct": -0.15,
+      "sector": "Transportation",
+      "top_holdings": ["UNP", "UPS", "FDX", "JBHT", "NSC"]
+    }
+  },
+  "macro_indicators": {
+    "us_10yr_yield": {
+      "name": "US 10Y Treasury Yield",
+      "value": 4.38,
+      "unit": "%",
+      "change_pct": 0.05
+    },
+    "usd_index": {
+      "name": "US Dollar Index (DXY)",
+      "ticker": "DX=F",
+      "value": 104.22,
+      "change_pct": 0.18
+    },
+    "us_cpi_yoy": {
+      "name": "US CPI YoY",
+      "value": 3.5,
+      "unit": "%",
+      "description": "Latest month"
+    },
+    "fed_funds_rate": {
+      "name": "Federal Funds Rate",
+      "value": 5.25,
+      "unit": "%",
+      "description": "Current target range upper bound"
+    },
+    "global_oil_demand_mbpd": {
+      "name": "Global Oil Demand",
+      "value": 103.2,
+      "unit": "million barrels/day"
+    },
+    "strait_of_hormuz_flow_mbpd": {
+      "name": "Strait of Hormuz Daily Flow",
+      "value": 21.0,
+      "unit": "million barrels/day",
+      "pct_of_global": 20.4
+    }
+  },
+  "individual_stocks": {
+    "XOM": {"name": "ExxonMobil", "price": 115.82, "change_pct": 1.32},
+    "CVX": {"name": "Chevron", "price": 156.45, "change_pct": 1.10},
+    "SHEL": {"name": "Shell", "price": 68.23, "change_pct": 0.95},
+    "TSM": {"name": "TSMC", "price": 142.55, "change_pct": -0.22},
+    "NVDA": {"name": "NVIDIA", "price": 876.32, "change_pct": 1.55},
+    "INTC": {"name": "Intel", "price": 42.18, "change_pct": 0.33},
+    "LMT": {"name": "Lockheed Martin", "price": 462.10, "change_pct": 2.35},
+    "RTX": {"name": "RTX", "price": 99.82, "change_pct": 1.88}
+  }
+}

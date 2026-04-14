@@ -1,0 +1,108 @@
+{
+  "signals": [
+    {
+      "id": "sig_001",
+      "title": "Strait of Hormuz Closure Threat",
+      "category": "geopolitical",
+      "severity": "critical",
+      "description": "Iranian military exercises near the Strait of Hormuz have raised closure risk assessments by US Navy intelligence. The strait handles ~21M barrels/day — roughly 20% of global oil trade. A full closure would redirect tankers via Cape of Good Hope (+15 days), spiking freight rates and oil prices.",
+      "affected_regions": ["Middle East", "Asia Pacific", "Western Europe"],
+      "affected_assets": ["CL=F", "BZ=F", "XLE", "XOM", "CVX", "SHEL", "IYT"],
+      "probability": 0.18,
+      "potential_oil_price_spike_pct": 35,
+      "timestamp": "2025-04-10T08:30:00Z",
+      "sources": ["US 5th Fleet communique", "Lloyds maritime risk rating"]
+    },
+    {
+      "id": "sig_002",
+      "title": "Taiwan Strait Military Escalation",
+      "category": "geopolitical",
+      "severity": "high",
+      "description": "PLA naval vessels conducted 48-hour encirclement drills around Taiwan. TSMC produces ~92% of the world's most advanced chips (<5nm). A blockade or conflict would severely disrupt the global semiconductor supply chain, with effects rippling into consumer electronics, automotive, and AI infrastructure.",
+      "affected_regions": ["East Asia", "North America", "Europe"],
+      "affected_assets": ["TSM", "SOXX", "NVDA", "INTC", "AAPL", "XLK"],
+      "probability": 0.12,
+      "potential_chip_supply_disruption_pct": 60,
+      "timestamp": "2025-04-09T14:00:00Z",
+      "sources": ["INDOPACOM briefing", "Taiwan MOFA statement"]
+    },
+    {
+      "id": "sig_003",
+      "title": "Russia-Ukraine War: Energy Supply Shock Risk",
+      "category": "geopolitical",
+      "severity": "high",
+      "description": "Ongoing conflict threatens remaining Russian natural gas transit routes through Ukraine. Germany and Central Europe remain exposed despite diversification post-2022. LNG import terminals at capacity. A hard winter combined with supply disruption could push EU natural gas prices to 2022 crisis levels.",
+      "affected_regions": ["Eastern Europe", "Western Europe"],
+      "affected_assets": ["NG=F", "TTF", "XLU", "SHEL", "BP"],
+      "probability": 0.30,
+      "potential_ng_price_spike_pct": 80,
+      "timestamp": "2025-04-08T10:00:00Z",
+      "sources": ["Gazprom transit data", "EU energy agency report"]
+    },
+    {
+      "id": "sig_004",
+      "title": "Red Sea / Bab-el-Mandeb Houthi Disruption",
+      "category": "logistics",
+      "severity": "high",
+      "description": "Houthi missile and drone attacks have forced major shipping lines (Maersk, MSC, CMA CGM) to reroute via Cape of Good Hope. Container shipping costs on Asia-Europe routes have surged 180%. Supply chain delays of 2-3 weeks are affecting European manufacturers.",
+      "affected_regions": ["Middle East", "Africa", "Europe", "Asia"],
+      "affected_assets": ["IYT", "MAERSK-B.CO", "XLE", "BZ=F", "MOO"],
+      "probability": 0.75,
+      "freight_rate_increase_pct": 180,
+      "timestamp": "2025-04-07T12:00:00Z",
+      "sources": ["Maersk fleet advisory", "Baltic Exchange Dry Index"]
+    },
+    {
+      "id": "sig_005",
+      "title": "China Rare Earth Export Restrictions",
+      "category": "geopolitical",
+      "severity": "high",
+      "description": "Beijing announced export license requirements for 7 rare earth elements critical for EV batteries, defense systems, and semiconductors. China controls ~85% of global rare earth processing. US and EU manufacturers face 6-12 month supply gaps. Lithium and neodymium prices have surged 40%.",
+      "affected_regions": ["North America", "Europe", "Asia"],
+      "affected_assets": ["LMT", "RTX", "NVDA", "LTHM", "MP", "XLK"],
+      "probability": 0.85,
+      "supply_gap_months": 9,
+      "timestamp": "2025-04-06T09:00:00Z",
+      "sources": ["MOFCOM China announcement", "USGS critical minerals report"]
+    },
+    {
+      "id": "sig_006",
+      "title": "Panama Canal Water Level Restrictions",
+      "category": "logistics",
+      "severity": "medium",
+      "description": "Prolonged drought has reduced Gatun Lake water levels, restricting daily transits from 36 to 24 vessels. LNG tankers and bulk carriers are most affected. US Gulf Coast LNG exports to Asia face delays, strengthening Asian LNG spot prices.",
+      "affected_regions": ["Americas", "Asia Pacific"],
+      "affected_assets": ["NG=F", "LNG stocks", "IYT"],
+      "probability": 0.90,
+      "transit_reduction_pct": 33,
+      "timestamp": "2025-04-05T16:00:00Z",
+      "sources": ["Panama Canal Authority advisory", "JKM LNG index"]
+    },
+    {
+      "id": "sig_007",
+      "title": "OPEC+ Production Cut Extension",
+      "category": "macro",
+      "severity": "medium",
+      "description": "OPEC+ ministers reaffirmed voluntary production cuts of 2.2M bpd through Q3 2025. Saudi Arabia maintaining its additional 1M bpd cut. With demand recovery in Asia and constrained supply, inventory draws are accelerating — supporting crude prices above $80.",
+      "affected_regions": ["Global"],
+      "affected_assets": ["CL=F", "BZ=F", "XLE", "XOM", "CVX"],
+      "probability": 0.82,
+      "supply_cut_mbpd": 2.2,
+      "timestamp": "2025-04-04T11:00:00Z",
+      "sources": ["OPEC secretariat communique", "EIA weekly inventory data"]
+    },
+    {
+      "id": "sig_008",
+      "title": "US Federal Reserve Rate Cut Signal",
+      "category": "macro",
+      "severity": "medium",
+      "description": "Fed Chair signals potential rate cuts in H2 2025, contingent on CPI falling below 3%. Markets pricing in 2-3 cuts by year-end. Dollar weakness expected, boosting commodity prices and EM equities. Gold and oil typically benefit from a dovish pivot.",
+      "affected_regions": ["Global"],
+      "affected_assets": ["^GSPC", "GLD", "CL=F", "EEM", "^DXY"],
+      "probability": 0.60,
+      "expected_cuts": 2.5,
+      "timestamp": "2025-04-03T14:30:00Z",
+      "sources": ["FOMC meeting minutes", "CME FedWatch tool"]
+    }
+  ]
+}
